@@ -3,7 +3,7 @@
   if (!hero || document.querySelector('#presentation-controls')) return;
   const stylesheet = document.createElement('link');
   stylesheet.rel = 'stylesheet';
-  stylesheet.href = new URL('presentation.css', document.currentScript.src).href;
+  stylesheet.href = new URL('presentation.css?v=theme-grid-20261209', document.currentScript.src).href;
   document.head.append(stylesheet);
   const node = (tag, text, className) => {
     const el = document.createElement(tag);
