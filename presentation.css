@@ -1,0 +1,43 @@
+#presentation-controls{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+#presentation-controls a,#presentation-controls button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 14px;border:1px solid var(--blue);border-radius:9px;background:var(--surface);color:var(--blue);font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+#presentation-controls #theme-toggle{background:var(--blue);color:#fff}
+#presentation-controls a:focus-visible,#presentation-controls button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+#ogloszenia-pokazowe{border-top:1px solid var(--border);padding:28px 0 36px}
+.listing-toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.listing-toolbar h2{margin:0;color:var(--navy);font-size:clamp(1.35rem,4vw,2rem)}
+.listing-track{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
+.listing-card{min-width:0;overflow:hidden;border:1px solid var(--border);border-radius:13px;background:var(--surface);box-shadow:var(--shadow)}
+.listing-card>button{display:flex;width:100%;height:100%;min-width:0;flex-direction:column;align-items:stretch;padding:0;border:0;background:transparent;color:var(--text);text-align:left;font:inherit;cursor:pointer}
+.listing-card>button:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
+.listing-card img{width:100%;height:112px;object-fit:cover}
+.listing-card .listing-content{display:block;padding:10px 12px 12px}
+.listing-card h3{margin:0 0 6px;color:var(--navy);font-size:1rem;line-height:1.25}
+.listing-card p{margin:4px 0;color:var(--muted);font-size:.88rem;line-height:1.35;overflow-wrap:anywhere}
+.listing-card small{display:inline-block;margin-top:7px;color:var(--blue);font-size:.75rem;font-weight:700}
+.presentation-note{margin:12px 0 0;color:var(--muted);font-size:.85rem}
+#ogloszenia-pokazowe>label{display:inline-block;margin-top:18px}
+#ogloszenia-pokazowe input[type=file]{display:block;max-width:100%;margin-top:8px;color:var(--text)}
+.presentation-dialog{width:min(92vw,520px);border:1px solid var(--border);border-radius:14px;padding:24px;background:var(--surface);color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.presentation-dialog::backdrop{background:rgba(5,15,30,.65)}
+.presentation-dialog h2{color:var(--navy)}
+.presentation-dialog p{color:var(--muted)}
+html[data-theme=dark]{color-scheme:dark;--navy:#e7eef8;--blue:#83bfff;--blue-dark:#a9d2ff;--orange:#f6b36f;--background:#101923;--surface:#192635;--text:#e8eef5;--muted:#b1bfce;--border:#35485c;--shadow:0 12px 30px rgba(0,0,0,.28)}
+html[data-theme=dark] body,html[data-theme=dark] main,html[data-theme=dark] .footer{background:var(--background);color:var(--text)}
+html[data-theme=dark] .topbar,html[data-theme=dark] .service-card,html[data-theme=dark] .request-form,html[data-theme=dark] .status-card,html[data-theme=dark] .listing-card,html[data-theme=dark] .presentation-dialog{background:var(--surface);color:var(--text);border-color:var(--border)}
+html[data-theme=dark] .brand,html[data-theme=dark] h1,html[data-theme=dark] h2,html[data-theme=dark] h3,html[data-theme=dark] .service-card h3,html[data-theme=dark] .form-field label,html[data-theme=dark] .listing-card h3,html[data-theme=dark] .presentation-dialog h2{color:var(--navy)}
+html[data-theme=dark] .lead,html[data-theme=dark] p,html[data-theme=dark] .field-help,html[data-theme=dark] .listing-card p,html[data-theme=dark] .presentation-note{color:var(--muted)}
+html[data-theme=dark] .form-field input,html[data-theme=dark] .form-field select,html[data-theme=dark] .form-field textarea,html[data-theme=dark] .service-search{background:#111d29;color:var(--text);border-color:var(--border)}
+html[data-theme=dark] .service-search input{color:var(--text)}
+html[data-theme=dark] .service-search input::placeholder{color:var(--muted)}
+html[data-theme=dark] .service-option{background:#223447;color:#c5e1ff;border-color:var(--border)}
+html[data-theme=dark] .service-option:hover,html[data-theme=dark] .service-option:focus-visible{background:#2a4057;border-color:var(--orange)}
+html[data-theme=dark] .button-secondary{background:#223447;color:#c5e1ff;border-color:var(--blue)}
+html[data-theme=dark] #bottom-nav{background:#192635;border-color:var(--border)}
+html[data-theme=dark] #bottom-nav a{color:#c5e1ff}
+html[data-theme=dark] #pomoc details{border-color:var(--border)}
+html[data-theme=dark] #pomoc details>summary{background:#223447;color:#c5e1ff}
+html[data-theme=dark] #pomoc details>summary:hover,html[data-theme=dark] #pomoc details[open]>summary{background:#2a4057;color:#fff}
+html[data-theme=dark] .preview-notice{background:#44351e;color:#ffe0a8;border-color:#725a32}
+@media (orientation:landscape) and (min-width:520px){.listing-track{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:900px){.listing-track{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.listing-card img{height:150px}}
+@media (max-width:380px) and (orientation:portrait){.listing-track{gap:8px}.listing-card .listing-content{padding:8px}.listing-card h3{font-size:.9rem}.listing-card p{font-size:.8rem}}
