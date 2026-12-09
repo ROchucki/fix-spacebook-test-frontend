@@ -34,7 +34,7 @@
 <div class="section-heading"><p class="eyebrow">Dla wykonawcy usług</p><h2 id="provider-title">Dodaj ofertę usług</h2><p class="lead">Opisz, jakie usługi oferujesz. Oferta nie jest jeszcze zapisywana w bazie.</p></div>
 <article id="provider-preview" hidden><h3>Podgląd testowej oferty</h3><p>Tu po wysłaniu formularza pojawi się oferta.</p></article>
 <form id="provider-form" class="request-form">
-<div class="form-field"><label for="provider-name">Imię lub nazwa wyświetlana wykonawcy</label><input id="provider-name" name="providerName" type="text" autocomplete="organization" placeholder="Np. Jan Kowalski" required></div>
+<div class="form-field"><label for="provider-name">Imię i nazwisko lub nazwa wyświetlana osoby prywatnej</label><input id="provider-name" name="providerName" type="text" autocomplete="organization" placeholder="Np. Jan Kowalski" required></div>
 <div class="form-field"><label for="provider-category">Kategoria usługi</label><select id="provider-category" name="providerCategory" required><option value="">Wybierz kategorię</option><option value="Naprawy samochodow">Naprawy samochodów</option><option value="Naprawy rowerow">Naprawy rowerów</option><option>Naprawy AGD i RTV</option><option value="Sprzatanie">Sprzątanie</option><option>Prace ogrodowe</option><option>Przeprowadzki</option><option value="Opieka nad zwierzetami">Opieka nad zwierzętami</option><option value="Inna usluga">Inna usługa</option></select></div>
 <div class="form-row">
 <div class="form-field"><label for="provider-location">Lokalizacja</label><input id="provider-location" name="providerLocation" type="text" placeholder="Np. Warszawa, Mokotów" required></div>
@@ -66,19 +66,19 @@
 </section>
 <section id="konto" class="request-section" aria-labelledby="account-title">
 <div class="section-heading"><p class="eyebrow">Twoje konto</p><h2 id="account-title">Logowanie i rejestracja</h2></div>
-<p id="auth-status" class="message" role="status" aria-live="polite">Trwa inicjalizacja obsługi kont.</p>
+<p id="auth-status" class="message" role="status" aria-live="polite">Logowanie i rejestracja są wyłączone w wersji testowej.</p>
 <div id="auth-forms">
 <form id="login-form" class="request-form">
 <div class="account-card-heading"><span class="account-logo-color" aria-hidden="true">Fix<span>&amp;</span>Spacebook</span><h3>Zaloguj się</h3><details class="account-help"><summary>Pomoc w logowaniu<br>pytania i odpowiedzi</summary><p>Co wpisać?<br>Podaj e-mail i hasło swojego konta.</p><p>Konto wymaga potwierdzenia?<br>Sprawdź pocztę.</p></details></div>
-<div class="form-field"><label for="login-email">Adres e-mail</label><input id="login-email" name="email" type="email" autocomplete="username" required><p class="field-help">Podaj adres e-mail swojego konta.</p></div>
-<div class="form-field"><label for="login-password">Hasło</label><input id="login-password" name="password" type="password" autocomplete="current-password" required></div>
+<div class="form-field"><label for="login-email">Adres e-mail</label><input id="login-email" name="email" type="email" autocomplete="username" required disabled><p class="field-help">Podaj adres e-mail swojego konta.</p></div>
+<div class="form-field"><label for="login-password">Hasło</label><input id="login-password" name="password" type="password" autocomplete="current-password" required disabled></div>
 <button class="button button-primary" type="submit" disabled>Zaloguj się</button>
 </form>
 <form id="register-form" class="request-form">
 <div class="account-card-heading"><span class="account-logo-color" aria-hidden="true">Fix<span>&amp;</span>Spacebook</span><h3>Załóż konto</h3><details class="account-help"><summary>Pomoc w założeniu konta<br>pytania i odpowiedzi</summary><p>Co wpisać?<br>Podaj e-mail i hasło minimum 8 znaków. Powtórz hasło.</p><p>Konto wymaga potwierdzenia?<br>Sprawdź pocztę.</p></details></div>
-<div class="form-field"><label for="register-email">Adres e-mail</label><input id="register-email" name="email" type="email" autocomplete="username" required><p class="field-help">Podaj adres e-mail swojego konta.</p></div>
-<div class="form-field"><label for="register-password">Hasło</label><input id="register-password" name="password" type="password" minlength="8" autocomplete="new-password" required><p class="field-help">Utwórz hasło do swojego konta. Minimum 8 znaków.</p></div>
-<div class="form-field"><label for="register-password-confirm">Powtórz hasło</label><input id="register-password-confirm" name="passwordConfirm" type="password" minlength="8" autocomplete="new-password" required><p class="field-help">Wpisz ponownie to samo hasło.</p></div>
+<div class="form-field"><label for="register-email">Adres e-mail</label><input id="register-email" name="email" type="email" autocomplete="username" required disabled><p class="field-help">Podaj adres e-mail swojego konta.</p></div>
+<div class="form-field"><label for="register-password">Hasło</label><input id="register-password" name="password" type="password" minlength="8" autocomplete="new-password" required disabled><p class="field-help">Utwórz hasło do swojego konta. Minimum 8 znaków.</p></div>
+<div class="form-field"><label for="register-password-confirm">Powtórz hasło</label><input id="register-password-confirm" name="passwordConfirm" type="password" minlength="8" autocomplete="new-password" required disabled><p class="field-help">Wpisz ponownie to samo hasło.</p></div>
 <p class="field-help">Po rejestracji sprawdź pocztę i potwierdź adres e-mail.</p>
 <button class="button button-primary" type="submit" disabled>Załóż konto</button>
 </form>
