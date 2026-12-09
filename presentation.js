@@ -23,14 +23,20 @@
   login.href = '#login-form';
   const register = node('a', 'Rejestracja');
   register.href = '#register-form';
-  const theme = button('Demo 2 — ciemny');
-  function setTheme(dark) {
+  const theme = button('Tryb ciemny');
+  theme.id = 'theme-toggle';
+  theme.setAttribute('aria-label', 'Przełącz motyw jasny lub ciemny');
+  const themeKey = 'fix-spacebook-theme';
+  function setTheme(dark, persist = false) {
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-    theme.textContent = dark ? 'Demo 1 — jasny' : 'Demo 2 — ciemny';
+    theme.textContent = dark ? 'Tryb jasny' : 'Tryb ciemny';
     theme.setAttribute('aria-pressed', String(dark));
+    if (persist) { try { localStorage.setItem(themeKey, dark ? 'dark' : 'light'); } catch (_) {} }
   }
-  setTheme(false);
-  theme.addEventListener('click', () => setTheme(document.documentElement.dataset.theme !== 'dark'));
+  let savedTheme = 'light';
+  try { savedTheme = localStorage.getItem(themeKey) || 'light'; } catch (_) {}
+  setTheme(savedTheme === 'dark');
+  theme.addEventListener('click', () => setTheme(document.documentElement.dataset.theme !== 'dark', true));
   controls.append(login, theme, register);
   hero.prepend(controls);
   const eyebrow = hero.querySelector('.eyebrow');
