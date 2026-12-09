@@ -41,3 +41,4 @@ html[data-theme=dark] .preview-notice{background:#44351e;color:#ffe0a8;border-co
 @media (orientation:landscape) and (min-width:520px){.listing-track{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:900px){.listing-track{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.listing-card img{height:150px}}
 @media (max-width:380px) and (orientation:portrait){.listing-track{gap:8px}.listing-card .listing-content{padding:8px}.listing-card h3{font-size:.9rem}.listing-card p{font-size:.8rem}}
+.listing-toolbar button{display:none!important}
