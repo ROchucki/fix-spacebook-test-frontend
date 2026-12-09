@@ -1,107 +1,103 @@
 <!doctype html>
 <html lang="pl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172b4d">
-  <meta name="description" content="Testowy frontend Fix&Spacebook — ogłoszenia i oferty usług osób prywatnych.">
-  <title>Fix&Spacebook — wersja testowa</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fix&Spacebook - platforma lokalnych usług w Polsce.">
+<title>Fix&Spacebook | Lokalne usługi</title>
+<link rel="stylesheet" href="style.css?v=buttons-1438">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Fix&Spacebook — strona główna"><span class="brand-mark">F</span><span>Fix<span class="brand-amp">&</span>Spacebook</span></a>
-    <nav class="topnav" aria-label="Nawigacja główna">
-      <a href="#ogloszenia">Ogłoszenia</a>
-      <a href="#jak-dziala">Jak to działa</a>
-    </nav>
-    <button class="button button-small button-outline" id="startCreate">Dodaj ogłoszenie</button>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">LOKALNA POMOC. KONKRETNE ZLECENIA.</p>
-        <h1>Znajdź pomoc.<br><span>Podziel się umiejętnościami.</span></h1>
-        <p class="hero-lead">Miejsce, w którym osoby prywatne mogą zlecać drobne prace i oferować swoją pomoc.</p>
-        <div class="hero-actions">
-          <button class="button button-primary" data-mode="hire">Szukam wykonawcy</button>
-          <button class="button button-light" data-mode="offer">Chcę coś wykonać</button>
-        </div>
-        <p class="test-note"><span class="dot"></span> Wersja testowa — ogłoszenia są widoczne tylko w tej sesji.</p>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-card art-card-back"><span class="art-icon">⌂</span><span class="art-line wide"></span><span class="art-line"></span><span class="art-pill"></span></div>
-        <div class="art-card art-card-front"><span class="art-check">✓</span><strong>Sprawa załatwiona!</strong><span class="art-line wide"></span><span class="art-line short"></span><div class="art-avatar-row"><i></i><i></i><i></i><span>+ pomoc w okolicy</span></div></div>
-        <div class="art-spark">✳</div>
-      </div>
-    </section>
-
-    <section class="quick-search" id="ogloszenia">
-      <div><p class="eyebrow">PRZEGLĄDAJ LOKALNE OGŁOSZENIA</p><h2>Co możemy dziś załatwić?</h2></div>
-      <div class="search-controls">
-        <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Np. montaż mebli, koszenie trawnika..." aria-label="Szukaj ogłoszeń"></label>
-        <select id="typeFilter" aria-label="Rodzaj ogłoszenia"><option value="all">Wszystkie ogłoszenia</option><option value="hire">Zlecę pracę</option><option value="offer">Wykonam</option></select>
-      </div>
-    </section>
-
-    <section class="content-grid">
-      <aside class="sidebar">
-        <div class="side-heading">Kategorie</div>
-        <button class="category active" data-category="all"><span>✦</span> Wszystkie</button>
-        <button class="category" data-category="Naprawy i montaż"><span>🔧</span> Naprawy i montaż</button>
-        <button class="category" data-category="Dom i porządki"><span>⌂</span> Dom i porządki</button>
-        <button class="category" data-category="Ogród i otoczenie"><span>🌿</span> Ogród i otoczenie</button>
-        <button class="category" data-category="Transport"><span>↗</span> Transport</button>
-        <button class="category" data-category="Komputer i nauka"><span>⌘</span> Komputer i nauka</button>
-        <p class="category-note">Kategorie są przykładowe i będą rozwijane w dalszych pracach nad katalogiem usług.</p>
-        <div class="side-promo"><span class="promo-icon">✳</span><strong>Masz wolną chwilę?</strong><p>Dodaj ofertę i pokaż, w czym możesz pomóc.</p><button class="text-button" data-mode="offer">Dodaj swoją ofertę →</button></div>
-      </aside>
-
-      <section class="listing-area" aria-live="polite">
-        <div class="listing-heading"><div><p class="eyebrow">TABLICA OGŁOSZEŃ</p><h2>Najnowsze ogłoszenia</h2></div><span class="result-count" id="resultCount">3 ogłoszenia</span></div>
-        <div class="listing-list" id="listingList"></div>
-        <div class="empty-state hidden" id="emptyState"><span>⌕</span><h3>Nie znaleziono ogłoszeń</h3><p>Zmień wyszukiwaną frazę lub wybierz inną kategorię.</p></div>
-      </section>
-    </section>
-
-    <section class="how-section" id="jak-dziala">
-      <p class="eyebrow">PROSTO I PRZEJRZYŚCIE</p><h2>Jak działa Fix&Spacebook?</h2>
-      <div class="steps">
-        <article class="step"><span>01</span><div class="step-icon">＋</div><h3>Dodaj ogłoszenie</h3><p>Opisz, jakiej pomocy szukasz albo co potrafisz wykonać.</p></article>
-        <article class="step"><span>02</span><div class="step-icon">⌕</div><h3>Znajdź dopasowanie</h3><p>Przeglądaj ogłoszenia i wyszukuj usługi według potrzeb.</p></article>
-        <article class="step"><span>03</span><div class="step-icon">✓</div><h3>Ustal szczegóły</h3><p>Skontaktuj się i uzgodnij zakres oraz termin pracy.</p></article>
-      </div>
-    </section>
-  </main>
-
-  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">F</span><span>Fix<span class="brand-amp">&</span>Spacebook</span></a><span>Prototyp interfejsu · wersja testowa</span><span>© Fix&Spacebook</span></footer>
-
-  <div class="modal-backdrop hidden" id="modalBackdrop">
-    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="closeModal" aria-label="Zamknij">×</button>
-      <p class="eyebrow">NOWE OGŁOSZENIE</p>
-      <h2 id="modalTitle">Dodaj ogłoszenie</h2>
-      <div class="mode-switch"><button class="mode-option selected" data-modal-mode="hire">Zlecę pracę</button><button class="mode-option" data-modal-mode="offer">Wykonam</button></div>
-      <form id="listingForm">
-        <label class="field-label" for="listingTitle">Tytuł ogłoszenia</label>
-        <input id="listingTitle" name="title" maxlength="75" required placeholder="Np. Skręcenie szafy i komody">
-        <label class="field-label" for="listingCategory">Kategoria</label>
-        <select id="listingCategory" name="category" required>
-          <option value="">Wybierz kategorię</option><option>Naprawy i montaż</option><option>Dom i porządki</option><option>Ogród i otoczenie</option><option>Transport</option><option>Komputer i nauka</option><option>Inne</option>
-        </select>
-        <label class="field-label" for="listingLocation">Miejscowość</label>
-        <input id="listingLocation" name="location" maxlength="60" required placeholder="Np. Warszawa">
-        <label class="field-label" for="listingDescription">Opis</label>
-        <textarea id="listingDescription" name="description" rows="4" maxlength="500" required placeholder="Opisz krótko zakres pracy lub swoje umiejętności..."></textarea>
-        <label class="field-label" for="listingContact">Sposób kontaktu (opcjonalnie)</label>
-        <input id="listingContact" name="contact" maxlength="80" placeholder="Np. wiadomość na platformie">
-        <p class="form-hint">To demonstracja. Nie podawaj prawdziwych danych osobowych. Formularz nie wysyła danych do serwera.</p>
-        <button class="button button-primary submit-button" type="submit">Pokaż podgląd ogłoszenia</button>
-      </form>
-    </section>
-  </div>
-  <div class="toast hidden" id="toast" role="status"></div>
+<div class="preview-notice" role="note">WERSJA TESTOWA — podgląd nowego katalogu usług. Formularze nie zapisują zleceń ani ofert w bazie, a logowanie i rejestracja są wyłączone. Nie wpisuj prawdziwych danych.</div>
+<header class="topbar">
+<a class="brand" href="#start" aria-label="Fix and Spacebook - strona główna">Fix<span>&amp;</span>Spacebook</a>
+<form id="service-search-form" class="service-search" role="search">
+<button class="search-submit" type="submit" aria-label="Wyszukaj kategorię"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M16 16l5 5"></path></svg></button>
+<input id="service-search" type="search" placeholder="Szukaj usługi…" aria-label="Szukaj kategorii usług" aria-controls="uslugi" autocomplete="off">
+<button id="clear-service-search" class="search-clear" type="button" aria-label="Wyczyść wyszukiwanie" hidden>×</button>
+</form>
+<a class="topbar-link" href="#uslugi">Kategorie</a>
+<a class="topbar-link" href="#konto">Konto</a>
+</header>
+<main id="start">
+<section class="hero">
+<p class="eyebrow">Lokalne usługi w jednym miejscu</p>
+<h1>Znajdź pomoc lub zaoferuj swoje usługi.</h1>
+<p class="lead">Fix&amp;Spacebook łączy osoby, które potrzebują pomocy, z osobami oferującymi lokalne usługi.</p>
+<div class="actions" aria-label="Wybierz dalszy krok">
+<a class="button button-primary" href="#dodaj-zlecenie">Szukam Zlecę</a>
+<button class="button button-secondary" type="button" data-action="provider">Wykonam usługi</button>
+</div>
+<p id="message" class="message" role="status" aria-live="polite"></p>
+</section>
+<section id="oferta-wykonawcy" class="request-section" aria-labelledby="provider-title" hidden>
+<div class="section-heading"><p class="eyebrow">Dla wykonawcy usług</p><h2 id="provider-title">Dodaj ofertę usług</h2><p class="lead">Opisz, jakie usługi oferujesz. Oferta nie jest jeszcze zapisywana w bazie.</p></div>
+<article id="provider-preview" hidden><h3>Podgląd testowej oferty</h3><p>Tu po wysłaniu formularza pojawi się oferta.</p></article>
+<form id="provider-form" class="request-form">
+<div class="form-field"><label for="provider-name">Imię lub nazwa wyświetlana wykonawcy</label><input id="provider-name" name="providerName" type="text" autocomplete="organization" placeholder="Np. Jan Kowalski" required></div>
+<div class="form-field"><label for="provider-category">Kategoria usługi</label><select id="provider-category" name="providerCategory" required><option value="">Wybierz kategorię</option><option value="Naprawy samochodow">Naprawy samochodów</option><option value="Naprawy rowerow">Naprawy rowerów</option><option>Naprawy AGD i RTV</option><option value="Sprzatanie">Sprzątanie</option><option>Prace ogrodowe</option><option>Przeprowadzki</option><option value="Opieka nad zwierzetami">Opieka nad zwierzętami</option><option value="Inna usluga">Inna usługa</option></select></div>
+<div class="form-row">
+<div class="form-field"><label for="provider-location">Lokalizacja</label><input id="provider-location" name="providerLocation" type="text" placeholder="Np. Warszawa, Mokotów" required></div>
+<div class="form-field"><label for="provider-area">Promień dojazdu</label><select id="provider-area" name="providerArea" required><option value="">Wybierz promień</option><option value="0">Tylko w mieście</option><option value="10">Do 10 km</option><option value="25">Do 25 km</option><option value="50">Do 50 km</option><option value="100">Do 100 km</option><option value="indywidualnie">Ustalę indywidualnie</option></select></div>
+</div>
+<div class="form-field"><label for="provider-description">Opis oferty i doświadczenia</label><textarea id="provider-description" name="providerDescription" rows="5" minlength="20" placeholder="Np. Od 5 lat serwisuję rowery. Oferuję regulację hamulców, przerzutek i podstawowe naprawy." required></textarea><p class="field-help">Minimum 20 znaków. Opisz zakres usług, doświadczenie i najważniejsze informacje. Nie wpisuj danych wrażliwych.</p></div>
+<div class="form-actions"><button class="button button-primary" type="submit">Dodaj ofertę</button><button id="close-provider-form" class="button button-secondary" type="button">Zamknij formularz</button></div>
+<p id="provider-form-message" class="message" role="status" aria-live="polite"></p>
+</form>
+</section>
+<section id="uslugi" class="services" aria-labelledby="services-title">
+<div class="section-heading"><p class="eyebrow">Kategorie usług</p><h2 id="services-title">Jakiej pomocy szukasz?</h2><p>Dotknij kategorii, aby rozwinąć listę usług.</p></div>
+<div class="service-grid">
+<article class="service-card"><details class="service-details"><summary><h3>Naprawy</h3></summary><p class="service-hint">Wybierz usługę:</p><div class="service-options"><a class="service-option" href="#dodaj-zlecenie" data-service-category="Naprawy samochodow" data-service-name="Samochody">Samochody</a><a class="service-option" href="#dodaj-zlecenie" data-service-category="Naprawy rowerow" data-service-name="Rowery">Rowery</a><a class="service-option" href="#dodaj-zlecenie" data-service-category="Naprawy AGD i RTV" data-service-name="AGD i RTV">AGD i RTV</a></div></details></article>
+<article class="service-card"><details class="service-details"><summary><h3>Dom i ogród</h3></summary><p class="service-hint">Wybierz usługę:</p><div class="service-options"><a class="service-option" href="#dodaj-zlecenie" data-service-category="Sprzatanie" data-service-name="Sprzątanie">Sprzątanie</a><a class="service-option" href="#dodaj-zlecenie" data-service-category="Prace ogrodowe" data-service-name="Prace ogrodowe">Prace ogrodowe</a><a class="service-option" href="#dodaj-zlecenie" data-service-category="Inna usluga" data-service-name="Drobne prace domowe">Drobne prace domowe</a></div></details></article>
+<article class="service-card"><details class="service-details"><summary><h3>Przeprowadzki</h3></summary><p class="service-hint">Wybierz usługę:</p><div class="service-options"><a class="service-option" href="#dodaj-zlecenie" data-service-category="Przeprowadzki" data-service-name="Transport">Transport</a><a class="service-option" href="#dodaj-zlecenie" data-service-category="Przeprowadzki" data-service-name="Noszenie rzeczy">Noszenie rzeczy</a><a class="service-option" href="#dodaj-zlecenie" data-service-category="Przeprowadzki" data-service-name="Pomoc w pakowaniu">Pomoc w pakowaniu</a></div></details></article>
+<article class="service-card"><details class="service-details"><summary><h3>Opieka</h3></summary><p class="service-hint">Wybierz usługę:</p><div class="service-options"><a class="service-option" href="#dodaj-zlecenie" data-service-category="Opieka nad zwierzetami" data-service-name="Opieka nad zwierzętami">Opieka nad zwierzętami</a><a class="service-option" href="#dodaj-zlecenie" data-service-category="Inna usluga" data-service-name="Pomoc w codziennych sprawach">Pomoc w codziennych sprawach</a></div></details></article>
+<article class="service-card"><details class="service-details"><summary><h3>Inne</h3></summary><p class="service-hint">Wybierz usługę:</p><div class="service-options"><a class="service-option" href="#dodaj-zlecenie" data-service-category="Inna usluga" data-service-name="Pomoc w zakupach">Pomoc w zakupach</a><a class="service-option" href="#dodaj-zlecenie" data-service-category="Inna usluga" data-service-name="Porady zdalne">Porady zdalne</a><a class="service-option" href="#dodaj-zlecenie" data-service-category="Inna usluga" data-service-name="Inna usługa">Inna usługa</a></div></details></article>
+</div>
+</section>
+<section id="dodaj-zlecenie" class="request-section" aria-labelledby="request-title">
+<div class="section-heading"><p class="eyebrow">Dla osoby szukającej pomocy</p><h2 id="request-title">Dodaj zlecenie</h2><p class="lead">Opisz, czego potrzebujesz. Odpowiedzi wykonawców i prywatne rozmowy są planowane.</p></div>
+<form id="request-form" class="request-form">
+<div class="form-field"><label for="category">Kategoria usługi</label><select id="category" name="category" required><option value="">Wybierz kategorię</option><option value="Naprawy samochodow">Naprawy samochodów</option><option value="Naprawy rowerow">Naprawy rowerów</option><option>Naprawy AGD i RTV</option><option value="Sprzatanie">Sprzątanie</option><option>Prace ogrodowe</option><option>Przeprowadzki</option><option value="Opieka nad zwierzetami">Opieka nad zwierzętami</option><option value="Inna usluga">Inna usługa</option></select></div>
+<div class="form-field"><label for="description">Opis zlecenia</label><textarea id="description" name="description" rows="5" minlength="20" placeholder="Np. Potrzebuję naprawy pralki. Pralka nie odprowadza wody." required></textarea><p class="field-help">Minimum 20 znaków. Opisz problem, miejsce wykonania usługi, ważne szczegóły i oczekiwany termin. Nie wpisuj danych wrażliwych.</p></div>
+<div class="form-row"><div class="form-field"><label for="location">Lokalizacja</label><input id="location" name="location" type="text" placeholder="Np. Warszawa, Mokotów" required></div><div class="form-field"><label for="budget">Budżet (opcjonalnie)</label><input id="budget" name="budget" type="text" inputmode="numeric" placeholder="Np. 20 lub 50 lub 100 PLN"></div></div>
+<button class="button button-primary" type="submit">Dodaj zlecenie</button><p id="form-message" class="message" role="status" aria-live="polite"></p>
+</form>
+</section>
+<section id="konto" class="request-section" aria-labelledby="account-title">
+<div class="section-heading"><p class="eyebrow">Twoje konto</p><h2 id="account-title">Logowanie i rejestracja</h2></div>
+<p id="auth-status" class="message" role="status" aria-live="polite">Trwa inicjalizacja obsługi kont.</p>
+<div id="auth-forms">
+<form id="login-form" class="request-form">
+<div class="account-card-heading"><span class="account-logo-color" aria-hidden="true">Fix<span>&amp;</span>Spacebook</span><h3>Zaloguj się</h3><details class="account-help"><summary>Pomoc w logowaniu<br>pytania i odpowiedzi</summary><p>Co wpisać?<br>Podaj e-mail i hasło swojego konta.</p><p>Konto wymaga potwierdzenia?<br>Sprawdź pocztę.</p></details></div>
+<div class="form-field"><label for="login-email">Adres e-mail</label><input id="login-email" name="email" type="email" autocomplete="username" required><p class="field-help">Podaj adres e-mail swojego konta.</p></div>
+<div class="form-field"><label for="login-password">Hasło</label><input id="login-password" name="password" type="password" autocomplete="current-password" required></div>
+<button class="button button-primary" type="submit" disabled>Zaloguj się</button>
+</form>
+<form id="register-form" class="request-form">
+<div class="account-card-heading"><span class="account-logo-color" aria-hidden="true">Fix<span>&amp;</span>Spacebook</span><h3>Załóż konto</h3><details class="account-help"><summary>Pomoc w założeniu konta<br>pytania i odpowiedzi</summary><p>Co wpisać?<br>Podaj e-mail i hasło minimum 8 znaków. Powtórz hasło.</p><p>Konto wymaga potwierdzenia?<br>Sprawdź pocztę.</p></details></div>
+<div class="form-field"><label for="register-email">Adres e-mail</label><input id="register-email" name="email" type="email" autocomplete="username" required><p class="field-help">Podaj adres e-mail swojego konta.</p></div>
+<div class="form-field"><label for="register-password">Hasło</label><input id="register-password" name="password" type="password" minlength="8" autocomplete="new-password" required><p class="field-help">Utwórz hasło do swojego konta. Minimum 8 znaków.</p></div>
+<div class="form-field"><label for="register-password-confirm">Powtórz hasło</label><input id="register-password-confirm" name="passwordConfirm" type="password" minlength="8" autocomplete="new-password" required><p class="field-help">Wpisz ponownie to samo hasło.</p></div>
+<p class="field-help">Po rejestracji sprawdź pocztę i potwierdź adres e-mail.</p>
+<button class="button button-primary" type="submit" disabled>Załóż konto</button>
+</form>
+</div>
+<button id="logout-button" class="button button-secondary" type="button" hidden disabled>Wyloguj się</button>
+</section>
+<section id="pomoc" class="request-section">
+<h2>Pomoc</h2><p><a href="#login-form">Pomoc w logowaniu</a></p><p><a href="#register-form">Pomoc w założeniu konta</a></p><h3>Najczęstsze pytania</h3>
+<details><summary>Jak założyć konto?</summary><p>Przejdź do <a href="#register-form">formularza rejestracji</a>. Obsługa kont wymaga jeszcze sprawdzenia.</p></details>
+<details><summary>Jak się zalogować?</summary><p>Przejdź do <a href="#login-form">formularza logowania</a>. Działanie logowania wymaga jeszcze sprawdzenia.</p></details>
+<details><summary>Jak dodać zlecenie?</summary><p>Instrukcja zostanie uzupełniona po sprawdzeniu funkcji dodawania zleceń.</p></details>
+<details><summary>Jak zaoferować usługę?</summary><p>Instrukcja zostanie uzupełniona po sprawdzeniu funkcji oferowania usług.</p></details>
+<details><summary>Jakie informacje wpisać w ogłoszeniu?</summary><p>Opisz zakres pracy i oczekiwany termin. Nie podawaj haseł, numeru PESEL ani danych dokumentów.</p></details>
+</section>
+<nav id="bottom-nav" aria-label="Nawigacja dolna"><a href="#start">🧭<span>Start</span></a><a href="#uslugi">🔎<span>Szukaj</span></a><a href="#pomoc">❔<span>Pomoc</span></a><a href="#konto">👤<span>Konto</span></a></nav>
+</main>
+<footer class="footer"><p>Fix&amp;Spacebook - projekt MVP lokalnych usług.</p></footer>
+<script src="services.js"></script>
+<script src="app.js"></script>
+<script src="presentation.js"></script>
 </body>
 </html>
